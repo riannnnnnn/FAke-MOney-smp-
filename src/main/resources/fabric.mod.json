@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "donuteconomy",
+  "version": "${version}",
+  "name": "DonutEconomy",
+  "description": "DonutSMP-inspired PvP economy and Diamond-max Spawn Shop for Fabric 1.21.11.",
+  "authors": [
+    "DonutEconomy"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.donuteconomy.DonutEconomyMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
